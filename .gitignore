@@ -1,0 +1,5 @@
+node_modules/
+tripforge-app/
+.expo/
+.env
+core-tests/.out/

@@ -1,0 +1,4 @@
+Node.js LTS
+Expo Go (on the phone)
+SerpApi key (flights and hotels)
+Groq API key (assistant)
